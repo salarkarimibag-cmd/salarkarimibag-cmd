@@ -11,7 +11,7 @@ Open to junior front-end or full-stack roles and freelance projects.
 A Persian (right-to-left) online supplement store with ZarinPal payments, an admin panel and 400+ automated tests — built alone in about two months, 206 merged pull requests.  
 `Next.js 16` `TypeScript` `MongoDB` `Tailwind CSS` `Vitest`
 
-**[NovaShop](https://github.com/salarkarimibag-cmd/novashop)** + **[API](https://github.com/salarkarimibag-cmd/novashop-backend)**  
+**[NovaShop](https://github.com/salarkarimibag-cmd/novashop)** + **[API](https://github.com/salarkarimibag-cmd/novashop-backend)** · [live demo](https://novashop-chi.vercel.app)  
 An online store front end with a separate Express + MongoDB REST API, JWT auth and admin pages.  
 `Next.js` `Zustand` `Formik` `Express` `MongoDB`
 
