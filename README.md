@@ -1,7 +1,7 @@
 # Hi, I'm Salar 👋
 
-Self-taught full-stack web developer from Iran. I build with **Next.js, React and TypeScript** on the front end and **Node.js, Express and MongoDB** on the back end.  
-Open to junior front-end or full-stack roles and freelance projects.
+Mid-level front-end developer from Iran, self-taught. I build with **Next.js, React, TypeScript and Tailwind CSS**.
+Open to mid-level front-end roles and freelance projects.
 
 🌐 [Portfolio](https://salarkarimi.vercel.app) · 📄 Résumé: [English](https://salarkarimi.vercel.app/resume-en.pdf) / [فارسی](https://salarkarimi.vercel.app/resume-fa.pdf) · ✉️ salarkarimi.bag@gmail.com
 
