@@ -1,6 +1,6 @@
 # Hi, I'm Salar 👋
 
-Mid-level front-end developer from Iran, self-taught. I build with **Next.js, React, TypeScript and Tailwind CSS**.
+Mid-level front-end developer from Iran with a B.Sc. in Software Engineering. I build with **Next.js, React, TypeScript and Tailwind CSS**.
 Open to mid-level front-end roles and freelance projects.
 
 🌐 [Portfolio](https://salarkarimi.vercel.app) · 📄 Résumé: [English](https://salarkarimi.vercel.app/resume-en.pdf) / [فارسی](https://salarkarimi.vercel.app/resume-fa.pdf) · ✉️ salarkarimi.bag@gmail.com
